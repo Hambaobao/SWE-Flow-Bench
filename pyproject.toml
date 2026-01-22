@@ -8,7 +8,7 @@ include = ["sweflow_bench*"]
 
 [project]
 authors = [{ name = "Lei Zhang", email = "jameszhang2880@gmail.com" }]
-description = "Fast Remote SWE Flow"
+description = "SWE-Flow-Bench is a benchmark for SWE agents."
 license = { text = "MIT" }
 name = "sweflow-bench"
 readme = "README.md"
@@ -20,7 +20,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 
-dependencies = ["docker", "datasets", "pydantic"]
+dependencies = ["docker>=7.1.0", "datasets>=4.1.0", "pydantic>=2.11.9"]
 
 [project.optional-dependencies]
 test = ["pytest"]
